@@ -5679,6 +5679,15 @@ Parrot Internal Representation:
   - parrot
   ace_mode: text
   language_id: 280
+Parsley:
+  type: programming
+  color: "#3B6EA5"
+  extensions:
+  - ".pars"
+  - ".part"
+  tm_scope: source.parsley
+  ace_mode: text
+  language_id: 1234567890
 Pascal:
   type: programming
   color: "#E3F171"
